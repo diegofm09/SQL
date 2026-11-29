@@ -1,0 +1,7 @@
+USE sql_practice;
+
+SHOW DATABASES;
+
+SHOW TABLES;
+
+
