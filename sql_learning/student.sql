@@ -1,6 +1,13 @@
 DESCRIBE student;
 
+
+
 SELECT * FROM student;
+
+SELECT student_name, major FROM student WHERE student_name = 'Mike' ORDER BY student_name DESC LIMIT 3;
+
+
+
 
 
 CREATE TABLE student(
@@ -42,4 +49,7 @@ UPDATE student SET student_name = 'Tom', major = 'Undecided' WHERE student_id = 
 
 
 DELETE FROM student WHERE student_id = 5;
+
+
+
 
