@@ -6,7 +6,7 @@ SELECT * FROM student;
 
 SELECT student_name, major FROM student WHERE student_name <> 'Mike' ORDER BY student_name DESC LIMIT 3;
 
-
+SELECT * FROM student WHERE student_name IN ('Claire', 'Kate', 'Mike');
 
 
 
