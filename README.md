@@ -1,6 +1,6 @@
 # SQL Journey 🗄️
 
-Hi! As part of my **Computer Science** roadmap, I created this repository to learn relational databases and SQL from scratch by documenting my daily practice. My main goal is to understand how data persistence works at a deeper level so I can later integrate it into my **Python** scripts, moving away from plain files to build faster, cleaner, and more scalable projects
+Hi! As part of my **Computer Science** roadmap, I created this repository to learn relational databases and SQL from scratch by documenting my daily practice. My main goal is to understand how data persistence works at a deeper level so I can later integrate it into my **Python** scripts, moving away from plain files and JSON, to build faster, cleaner, and more scalable projects
 
 ## 🛠️ About my learning in this repository
 
