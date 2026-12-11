@@ -5,6 +5,8 @@ USE company;
 
 
 
+
+
 CREATE TABLE employee (
     emp_id INT PRIMARY KEY,
     first_name VARCHAR(40),
@@ -31,6 +33,7 @@ DESCRIBE employee;
 
 
 
+
 CREATE TABLE branch (
     branch_id INT PRIMARY KEY,
     branch_name VARCHAR(40),
@@ -42,6 +45,7 @@ CREATE TABLE branch (
 );
 
 DROP TABLE branch;
+
 
 
 
@@ -78,7 +82,6 @@ CREATE TABLE works_with(
 
 
 
-
 CREATE TABLE branch_supplier(
     branch_id INT,
     supplier_name VARCHAR(40),
@@ -90,5 +93,6 @@ CREATE TABLE branch_supplier(
     REFERENCES branch(branch_id)
     ON DELETE CASCADE
 );
+
 
 DROP TABLE branch_supplier;
