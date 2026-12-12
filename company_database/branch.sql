@@ -1,8 +1,4 @@
 
-
-
-
-
 CREATE TABLE branch (
     branch_id INT PRIMARY KEY,
     branch_name VARCHAR(40),
@@ -16,3 +12,4 @@ CREATE TABLE branch (
 DROP TABLE branch;
 
 
+INSERT INTO branch VALUES(1, 'Corporate', 100, '2006-02-09');
