@@ -1,6 +1,4 @@
 
-
-
 CREATE TABLE branch_supplier(
     branch_id INT,
     supplier_name VARCHAR(40),
