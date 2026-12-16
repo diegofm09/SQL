@@ -2,8 +2,6 @@
 DESCRIBE employee;
 
 
-SELECT * FROM employee;
-
 CREATE TABLE employee (
     emp_id INT PRIMARY KEY,
     first_name VARCHAR(40),
