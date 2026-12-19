@@ -17,3 +17,22 @@ SELECT first_name AS forename, last_name AS surname FROM employee;
 
 
 SELECT DISTINCT sex FROM employee;
+
+
+
+SELECT COUNT(emp_id) FROM employee WHERE sex = 'F' and birth_date > '1970-01-01';
+
+
+SELECT AVG(salary) FROM employee WHERE sex = 'M';
+
+
+SELECT SUM(salary) FROM employee;
+
+
+SELECT COUNT(sex), sex FROM employee GROUP BY sex;
+
+
+SELECT SUM(total_sales), emp_id FROM works_with GROUP BY emp_id;
+
+
+SELECT SUM(total_sales) AS money_spent, client_id FROM works_with GROUP BY client_id;
