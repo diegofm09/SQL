@@ -20,6 +20,7 @@ SELECT DISTINCT sex FROM employee;
 
 
 
+
 SELECT COUNT(emp_id) FROM employee WHERE sex = 'F' and birth_date > '1970-01-01';
 
 

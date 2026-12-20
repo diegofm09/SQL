@@ -31,7 +31,6 @@ INSERT INTO employee VALUES(105, 'Stanley', 'Hudson', '1958-02-19', 'M', 69000, 
 
 
 
-
 INSERT INTO employee VALUES(106, 'Josh', 'Porter', '1969-09-05', 'M', 78000, 100, NULL);
 
 INSERT INTO branch VALUES(3, 'Stamford', 106, '1998-02-13');

@@ -1,5 +1,4 @@
 
-
 CREATE TABLE works_with(
     emp_id INT,
     client_id INT,
