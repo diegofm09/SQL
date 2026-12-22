@@ -13,3 +13,5 @@ CREATE TABLE branch_supplier(
 
 
 DROP TABLE branch_supplier;
+
+UPDATE branch_supplier SET supplier_name = 'Stamford Labels' WHERE branch_id = 3 AND supplier_name = 'Stamford Lables';

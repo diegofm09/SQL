@@ -37,3 +37,15 @@ SELECT SUM(total_sales), emp_id FROM works_with GROUP BY emp_id;
 
 
 SELECT SUM(total_sales) AS money_spent, client_id FROM works_with GROUP BY client_id;
+
+
+
+
+SELECT * FROM client WHERE client_name LIKE 'LLC%';
+
+SELECT * FROM branch_supplier WHERE supplier_name LIKE '%Label%';
+
+SELECT * FROM employee WHERE birth_date LIKE '____-10-__';
+
+SELECT * FROM client WHERE client_name LIKE '%school%';
+
