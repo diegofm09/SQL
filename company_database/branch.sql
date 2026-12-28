@@ -9,5 +9,8 @@ CREATE TABLE branch (
     ON DELETE SET NULL
 );
 
+
+
+
 DROP TABLE branch;
 
