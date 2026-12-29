@@ -13,6 +13,8 @@ CREATE TABLE employee (
     branch_id INT
 );
 
+
+
 ALTER TABLE employee
 ADD FOREIGN KEY(branch_id)
 REFERENCES branch(branch_id)
