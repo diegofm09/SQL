@@ -13,8 +13,3 @@ CREATE TABLE works_with(
     REFERENCES client(client_id)
     ON DELETE CASCADE
 );
-
-
-
-
-

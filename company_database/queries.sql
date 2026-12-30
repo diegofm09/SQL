@@ -107,4 +107,3 @@ WHERE client.branch_id IN (
     WHERE branch.mgr_id = 102
     LIMIT 1
 );
-

@@ -10,7 +10,4 @@ CREATE TABLE branch (
 );
 
 
-
-
 DROP TABLE branch;
-

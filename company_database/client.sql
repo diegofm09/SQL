@@ -7,6 +7,3 @@ CREATE TABLE client(
     REFERENCES branch(branch_id)
     ON DELETE SET NULL
 );
-
-
-
